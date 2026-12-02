@@ -1,0 +1,14 @@
+:root {
+    --dark-blue: #0c1f36;
+    --beige: #f5f5dc;
+}
+
+.navbar{
+    background-color: var(--dark-blue);
+    padding: 10px;
+    border-radius: 5px;
+}
+.heading {
+    font-size: 30px;
+    color: var(--beige);
+}
