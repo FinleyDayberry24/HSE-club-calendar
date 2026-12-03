@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Create an Event</title>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html"><h1 class="navheading">HSE Club Calendar</h1></a>
+        <button onclick="window.location.href='eventcreate.html'">➕</button>
+        <button onclick="window.location.href='eventcreate.html'">Login</button>
+    </nav>
+
+    <main>
+        <h2>Create an Event</h2>
+        <form>
+            <label for="event-name">Event Name:</label>
+            <input type="text" id="event-name" name="event-name" required>
+
+            <label for="event-date">Event Date:</label>
+            <input type="date" id="event-date" name="event-date" required>
+
+            <label for="event-description">Description:</label>
+            <textarea id="event-description" name="event-description"></textarea>
+
+            <button type="submit">Create Event</button>
+        </form>
+    </main>
+</body>
+</html>
