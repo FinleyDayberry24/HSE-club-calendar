@@ -10,22 +10,44 @@
     <nav class="navbar">
         <a href="index.html"><h1 class="navheading">HSE Club Calendar</h1></a>
         <button onclick="window.location.href='eventcreate.html'">➕</button>
-        <button onclick="window.location.href='eventcreate.html'">Login</button>
+        <button onclick="window.location.href='login.html'">Login</button>
     </nav>
 
-    <main>
-        <h2>Create an Event</h2>
-        <form>
-            <label for="event-name">Event Name:</label>
-            <input type="text" id="event-name" name="event-name" required>
-
-            <label for="event-date">Event Date:</label>
-            <input type="date" id="event-date" name="event-date" required>
-
-            <label for="event-description">Description:</label>
-            <textarea id="event-description" name="event-description"></textarea>
-
-            <button type="submit">Create Event</button>
+    <main class="event-main">
+        <header class="event-header">
+            <h2>Create an Event</h2>
+        </header>
+        <form class="event-form" action = "#" method = "post">
+            <fieldset class="event-fieldset">
+                <div class="event-fields">
+                    <div class="form-group event-group-wide">
+                        <label for="event-type">Select Club:</label>
+                        <select id="event-type" name="event-type" required>
+                            <option value="" disabled selected>Choose a club</option>
+                            <option value="club1">Club 1</option>
+                            <option value="club2">Club 2</option>
+                            <option value="club3">Club 3</option>
+                        </select>
+                    </div>
+                    <div class="form-group event-group-wide">
+                        <label for="event-name">Event Name:</label>
+                        <input type="text" id="event-name" name="event-name" placeholder="e.g. Community garden clean-up" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-date">Event Date:</label>
+                        <input type="date" id="event-date" name="event-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-location">Event Location:</label>
+                        <input type="text" id="event-location" name="event-location" placeholder="e.g. CCA gathering stairs" required>
+                    </div>
+                    <div class="form-group event-group-wide">
+                        <label for="event-description">Description:</label>
+                        <textarea id="event-description" name="event-description" rows="4" placeholder="Additional information for sponsor."></textarea>
+                    </div>
+                </div>
+                <button class="event-submit" type="submit">Create Event</button>
+            </fieldset>
         </form>
     </main>
 </body>

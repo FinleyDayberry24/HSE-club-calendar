@@ -5,6 +5,10 @@
     --light-gray: #e0e0e0;
 }
 
+h2 {
+    font-family: 'Charis SIL', serif;
+}
+
 .navbar{
     background-color: var(--dark-gray);
     padding: 10px;
@@ -27,6 +31,213 @@ button {
     font-family: 'Fira Sans', sans-serif;
 }
 
+.form-group {
+    margin-bottom: 15px;
+}
+
+fieldset {
+    border: 1px solid var(--light-gray);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+legend {
+    font-weight: bold;
+    font-family: 'Charis SIL', serif;
+}
+
+form{
+    font-family: 'Fira Sans', sans-serif;
+}
+
 a {
     text-decoration: none;
+}
+
+.login-main {
+    display: grid;
+    place-items: center;
+    min-height: calc(100vh - 90px);
+    box-sizing: border-box;
+    padding: 48px 20px;
+}
+
+.login-form {
+    width: min(100%, 430px);
+}
+
+.login-fieldset {
+    padding: clamp(24px, 5vw, 36px);
+    border: 1px solid #e4e8ef;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 16px 40px rgb(34 32 34 / 10%);
+}
+
+.login-fieldset h2 {
+    margin: 4px 0 8px;
+    color: var(--dark-gray);
+    font-family: 'Charis SIL', serif;
+    font-size: 30px;
+    text-align: center;
+}
+
+.login-intro {
+    margin: 0 0 28px;
+    color: #66616b;
+    text-align: center;
+}
+
+.login-fieldset .form-group {
+    margin-bottom: 20px;
+}
+
+.login-fieldset label {
+    display: block;
+    margin-bottom: 7px;
+    font-family: 'Fira Sans', sans-serif;
+    color: var(--dark-gray);
+    font-weight: 500;
+}
+
+.login-fieldset input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #cfd4dd;
+    border-radius: 8px;
+    background: #fbfcfe;
+    color: var(--dark-gray);
+    font: inherit;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.login-fieldset input::placeholder {
+    color: #9298a3;
+}
+
+.login-fieldset input:focus {
+    border-color: #5b6272;
+    outline: none;
+    box-shadow: 0 0 0 3px rgb(91 98 114 / 15%);
+}
+
+.login-submit {
+    width: 100%;
+    padding: 12px 16px;
+    background: var(--dark-gray);
+    color: white;
+    font-weight: 600;
+}
+
+.login-submit:focus-visible {
+    outline: 3px solid #858b99;
+    outline-offset: 3px;
+}
+
+.event-main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 44px 24px 60px;
+}
+
+.event-header {
+    margin-bottom: 24px;
+}
+
+.event-eyebrow {
+    margin: 0 0 8px;
+    color: #60755c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.event-header h2 {
+    margin: 0 0 8px;
+    color: #2e382c;
+    font-family: 'Charis SIL', serif;
+    font-size: clamp(30px, 5vw, 38px);
+}
+
+.event-header > p:last-child {
+    margin: 0;
+    color: #62685f;
+}
+
+.event-fieldset {
+    padding: clamp(20px, 4vw, 32px);
+    border: 1px solid #e3e1d8;
+    border-left: 4px solid #718467;
+    border-radius: 8px;
+    background: #fffefa;
+    box-shadow: 0 12px 30px rgb(46 56 44 / 8%);
+}
+
+.event-fieldset legend {
+    padding: 0 10px;
+    color: #3d4d38;
+}
+
+.event-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 20px;
+}
+
+.event-group-wide {
+    grid-column: 1 / -1;
+}
+
+.event-fields .form-group {
+    margin-bottom: 20px;
+}
+
+.event-fields label {
+    display: block;
+    margin-bottom: 7px;
+    color: #343a32;
+    font-weight: 500;
+}
+
+.event-fields input,
+.event-fields select,
+.event-fields textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 13px;
+    border: 1px solid #d5d8ce;
+    border-radius: 6px;
+    background: #fff;
+    color: #30362e;
+    font: inherit;
+}
+
+.event-fields textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.event-fields input::placeholder,
+.event-fields textarea::placeholder {
+    color: #92978d;
+}
+
+.event-submit {
+    padding: 12px 20px;
+    border-radius: 6px;
+    background: #53694c;
+    color: white;
+    font-weight: 600;
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+@media (max-width: 560px) {
+    .event-main {
+        padding: 32px 16px 44px;
+    }
+
+    .event-fields {
+        grid-template-columns: 1fr;
+    }
 }
