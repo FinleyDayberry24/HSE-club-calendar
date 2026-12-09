@@ -5,6 +5,10 @@
     --light-gray: #e0e0e0;
 }
 
+* {
+    font-family: 'Fira Sans', sans-serif;
+}
+
 h2 {
     font-family: 'Charis SIL', serif;
 }
@@ -36,6 +40,34 @@ button {
     cursor: pointer;
     border-radius: 25px;
     font-family: 'Fira Sans', sans-serif;
+}
+
+.main-calendar {
+    display: flex;
+    justify-content: center;
+    min-height: calc(100vh - 90px);
+    padding: 20px;
+    gap: 20px;
+}
+
+.main-calendar div {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    max-width: 800px;
+    width: 100%;
+    min-height: 40%;
+    border: 2px solid var(--dark-gray);
+    border-radius: 10px;
+    max-height: 600px;
+    background-color: var(--light-gray);
+}
+
+.main-calendar h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-family: 'Charis SIL', serif;
+    font-size: 25px;
 }
 
 .form-group {
@@ -117,23 +149,13 @@ a {
     color: #9298a3;
 }
 
-.login-fieldset input:focus {
-    border-color: #5b6272;
-    outline: none;
-    box-shadow: 0 0 0 3px rgb(91 98 114 / 15%);
-}
-
 .login-submit {
     width: 100%;
     padding: 12px 16px;
     background: var(--dark-gray);
     color: white;
     font-weight: 600;
-}
-
-.login-submit:focus-visible {
-    outline: 3px solid #858b99;
-    outline-offset: 3px;
+    border: none;
 }
 
 .event-main {
@@ -146,14 +168,6 @@ a {
 
 .event-header {
     margin-bottom: 24px;
-}
-
-.event-eyebrow {
-    margin: 0 0 8px;
-    color: var(--dark-gray);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
 }
 
 .event-header h2 {
@@ -175,7 +189,6 @@ a {
     background: var(--light-gray);
     box-shadow: 0 12px 30px rgb(46 56 44 / 8%);
 }
-
 
 .event-fields {
     display: grid;
@@ -211,23 +224,26 @@ a {
     font: inherit;
 }
 
-.event-fields textarea {
-    min-height: 110px;
-    resize: vertical;
-}
-
-.event-fields input::placeholder,
-.event-fields textarea::placeholder {
-    color: var(--light-gray);
-}
-
 .event-submit {
     padding: 12px 20px;
     border-radius: 6px;
     background: var(--dark-gray);
     color: white;
-    font-weight: 600;
-    transition: background-color 150ms ease, transform 150ms ease;
+    border: none;
+}
+
+footer {
+    bottom: 0;
+    width: 100%;
+    background-color: var(--dark-gray);
+    height: 20px;
+}
+
+footer p {
+    text-align: center;
+    font-family: 'Fira Sans', sans-serif;
+    color: var(--light-gray);
+    align-items: center;
 }
 
 @media (max-width: 560px) {
@@ -237,5 +253,17 @@ a {
 
     .event-fields {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 1050px){
+    .main-calendar {
+        flex-direction: column;
+        align-content: center;
+    }
+    .main-calendar div {
+        min-height: 500px;
+        max-width: 60%;
+        justify-self: center;
     }
 }
