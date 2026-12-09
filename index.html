@@ -19,9 +19,34 @@
     </nav>
 
     <main>
+        <h1>Welcome, member!</h1>
+
+        <!-- Calendar -->
         <div class = "main-calendar">
+            <div class = "buttons">
+                <button class = "prev-week" onclick="prevWeek()">&#10094;</button>
+            </div>
             <div class = "calendar-days">
                 <h1>Monday</h1>
+
+                <div class = "calendar-events">
+                    <div class = "event">
+                        <h2>Club 1 Meeting</h2>
+                        <p>3:00 PM - 4:00 PM</p>
+                    </div>
+                </div>
+                <div class = "calendar-events">
+                    <div class = "event">
+                        <h2>Club 1 Meeting</h2>
+                        <p>3:00 PM - 4:00 PM</p>
+                    </div>
+                </div>
+                <div class = "calendar-events">
+                    <div class = "event">
+                        <h2>Club 1 Meeting</h2>
+                        <p>3:00 PM - 4:00 PM</p>
+                    </div>
+                </div>
             </div>
             <div class = "calendar-days">
                 <h1>Tuesday</h1>
@@ -35,10 +60,10 @@
             <div class = "calendar-days">
                 <h1>Friday</h1>
             </div>
+            <div class = "buttons">
+                <button class = "next-week" onclick="nextWeek()">&#10095;</button>
+            </div>
         </div>
     </main>
-    <footer>
-        <p>HSE Club Calendar</p>
-    </footer>
 </body>
 </html>

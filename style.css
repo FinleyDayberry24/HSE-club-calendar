@@ -9,10 +9,11 @@
     font-family: 'Fira Sans', sans-serif;
 }
 
-h2 {
+h1, h2 {
     font-family: 'Charis SIL', serif;
 }
 
+/* navbar styling */
 .navbar{
     background-color: var(--dark-gray);
     padding: 10px;
@@ -42,6 +43,7 @@ button {
     font-family: 'Fira Sans', sans-serif;
 }
 
+/* calendar styling */
 .main-calendar {
     display: flex;
     justify-content: center;
@@ -50,7 +52,7 @@ button {
     gap: 20px;
 }
 
-.main-calendar div {
+.calendar-days {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
     gap: 10px;
@@ -70,6 +72,45 @@ button {
     font-size: 25px;
 }
 
+.prev-week, .next-week {
+    align-self: center;
+    justify-self: center;
+    font-size: 24px;
+    background-color: var(--light-gray);
+    color: var(--dark-gray);
+    border: 2px solid var(--dark-gray);
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+.buttons {
+    max-height: 600px;
+    align-content: center;
+}
+
+/* calendar events styling */
+.event {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    align-items: top;
+    justify-self: center;
+    min-width: 200px;
+}
+
+.calendar-events {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    /* justify-content: center; */
+    justify-self: center;
+}
+
+/* form styling */
 .form-group {
     margin-bottom: 15px;
 }
@@ -93,6 +134,7 @@ a {
     text-decoration: none;
 }
 
+/* login form styling */
 .login-main {
     display: grid;
     justify-items: center;
@@ -158,6 +200,7 @@ a {
     border: none;
 }
 
+/* event creation form styling */
 .event-main {
     max-width: 760px;
     min-width: 400px;
@@ -232,6 +275,7 @@ a {
     border: none;
 }
 
+/* footer styling */
 footer {
     bottom: 0;
     width: 100%;
@@ -246,6 +290,7 @@ footer p {
     align-items: center;
 }
 
+/* responsive design */
 @media (max-width: 560px) {
     .event-main {
         padding: 32px 16px 44px;
@@ -265,5 +310,8 @@ footer p {
         min-height: 500px;
         max-width: 60%;
         justify-self: center;
+    }
+    .prev-week, .next-week {
+        justify-content: center;
     }
 }
